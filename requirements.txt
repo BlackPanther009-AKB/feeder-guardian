@@ -1,0 +1,12 @@
+# Core (required)
+numpy>=1.26
+pandas>=2.2
+scipy>=1.11          # HiGHS MILP solver (rebalancing), NNLS, linprog (battery)
+scikit-learn>=1.4    # gap radar (quantile gradient boosting)
+matplotlib>=3.8      # report charts
+pytest>=8.0
+
+# Optional: HTTP API for the virtual head-end (python -m fg api) and its tests
+fastapi>=0.110
+uvicorn>=0.29
+httpx>=0.27
