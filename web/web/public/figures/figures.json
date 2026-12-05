@@ -1,0 +1,81 @@
+{
+ "generated": "2026-11-27 05:44",
+ "figures": [
+  {
+   "slug": "lifeline-machine",
+   "fig": "Fig 1",
+   "title": "The Lifeline machine",
+   "hint": "20% shortfall",
+   "readout": "gap 2,087 kW of 10,433 kW forecast",
+   "keys": [
+    {
+     "mark": "lit",
+     "label": "Switches set to stage 1 (2 kW a home)"
+    },
+    {
+     "mark": "raised",
+     "label": "Weights: the gap, one plate for 2% of forecast demand"
+    }
+   ],
+   "caption": "The gap (2,087 kW, 20% of forecast demand) goes to the optimiser, which finds the loosest stage that closes it and puts the least-burdened transformers on it first. Each transformer's meters then hold that limit.",
+   "label": "A control desk: a weight stack stands for the evening's gap, a selector turret sets the stage, a rack of 60 switches holds one stage per transformer (14 turned, lit), and a wire takes the limit to a smart meter."
+  },
+  {
+   "slug": "watch-and-adjust",
+   "fig": "Fig 2",
+   "title": "Watch and adjust",
+   "hint": "every 5 minutes",
+   "readout": "2 changes: tightens 1 at 19:05, then loosens 1 at 19:40",
+   "keys": [
+    {
+     "mark": "lit",
+     "label": "The load trace, the ratchet's pointer and the levers it moved"
+    },
+    {
+     "mark": "flat",
+     "label": "The limit during the window, and the same evening with no shortfall"
+    }
+   ],
+   "caption": "A day-ahead plan rests on a forecast that is a few percent off. The substation load is read every 5 minutes: above the aim the next transformers go one stage tighter, well below it the most-burdened go looser.",
+   "label": "A strip-chart recorder draws the district load through the 20% evening under its limit; a ratchet with 24 teeth clicks once per 5-minute check during the 120-minute window, and moves a lever on a switch bank each time the loop changes a transformer."
+  },
+  {
+   "slug": "phase-rebalancing",
+   "fig": "Fig 3",
+   "title": "Phase rebalancing",
+   "hint": "on our test transformer",
+   "readout": "neutral 146 A to 14 A",
+   "keys": [
+    {
+     "mark": "lit",
+     "label": "The 7 homes the lineman moves, and each meter's reading after"
+    },
+    {
+     "mark": "flat",
+     "label": "Faint needles: the reading before the moves"
+    }
+   ],
+   "caption": "Before, the R phase carries 60.4, 40.2, 25.5 kW against the others. Phase identification from 30-minute meter data finds each home's phase; the fewest moves (a mixed-integer programme) bring it to 42.6, 42.3, 41.0 kW.",
+   "label": "Three bus bars on insulators stand for the R, Y and B phases of our test transformer, with a neutral bar in front. Every home is a tap on its phase (69, 49, 39 after the fix); the 7 moved homes are lit. Ammeter needles show each phase's evening load after the moves, with a faint needle where it was before."
+  },
+  {
+   "slug": "proof-engine",
+   "fig": "Fig 4",
+   "title": "The proof engine",
+   "hint": "1,000 summers x 30 evenings",
+   "readout": "Feeder Guardian 0, even rotation 4,252, poorest-first 5,829",
+   "keys": [
+    {
+     "mark": "lit",
+     "label": "Feeder Guardian's gauge: zero connections dark"
+    },
+    {
+     "mark": "flat",
+     "label": "Gauge marks: P10 and P90 across summers, scale 0 to 8,000"
+    }
+   ],
+   "caption": "Every summer draws 30 shortfall evenings of different depth, length and heat. All three methods run on the same homes and the same random draws, and each result is read as P10, P50 and P90 across summers.",
+   "label": "A card tabulator: a hopper of simulated summers feeds a reader; three stackers take the results for Feeder Guardian, even rotation, poorest-first, each with a gauge whose needle is the median of the most connections switched off at once and whose marks are P10 and P90."
+  }
+ ]
+}
