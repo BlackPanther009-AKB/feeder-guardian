@@ -1,6 +1,6 @@
 # Feeder Guardian
 
-**Live demo: https://LIVE-DEMO-URL**
+**Live demo: https://feeder-guardian.vercel.app**
 
 **Share the shortfall, not the dark.** When an Indian city is short of power in the evening, the
 utility switches whole transformers off in rotation, often the poorest areas first. Feeder Guardian
